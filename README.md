@@ -10,5 +10,6 @@ Chạy ở thư mục gốc của repo catalog. Đường dẫn trong zip tính 
 
 ```sh
 gh release download drafts-2026-12-27 -R ntrhieu98/van-hon-van-dao-art-drafts -D tmp/drafts
+gh release download drafts-2026-12-27-dot-1 -R ntrhieu98/van-hon-van-dao-art-drafts -D tmp/drafts
 for f in tmp/drafts/*.zip; do unzip -n "$f"; done
 ```
